@@ -1,7 +1,8 @@
 # Arianna Siniscalchi
 *Computer Engineering Student @ University of Bergamo*
 
-📧 **Contact:** siniscalchi.arianna@gmail.com
+📧 **Contact:** siniscalchi.arianna@gmail.com  
+🌍 **Languages:** Italian (Native) • English (B2) • Spanish (Basic)
 
 ---
 
@@ -16,6 +17,7 @@
 | :--- | :--- |
 | **🟢 Core Languages** | `C++` • `Java` • `JavaScript` |
 | **🔵 Low-Level** | `MIPS Assembly` |
+| **🟡 Data & Statistics** | `R` |
 | **🟠 Workflow** | `Git` • `GitHub` |
 
 ---
@@ -24,7 +26,7 @@
 
 | Institution | Degree | Location | Timeline |
 | :--- | :--- | :--- | :--- |
-| **University of Bergamo** | B.Eng. Computer Engineering | Dalmine (BG), Italy | 2025 - *Present* (Grad. 2028) |
+| **University of Bergamo** | B.Eng. Computer Engineering | Dalmine (BG), Italy | 2025 – *Present* (Grad. 2028) |
 
 ---
 
@@ -36,7 +38,7 @@
 | Project | Semester | Stack | Key Learnings |
 | :--- | :--- | :--- | :--- |
 | 💻 [**C++ Core Programming**](https://github.com/AriannaSiniscalchi/cpp-core-programming) | Sem. I | `C++` | Algorithmic logic, procedural design, input validation. |
-| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | Sem. II | `Java` | Object-Oriented Software Design, inheritance, polymorphism. |
+| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | Sem. II | `Java` | Object-oriented software design, inheritance, polymorphism. |
 | 💾 [**MIPS Architecture**](https://github.com/AriannaSiniscalchi/mips-architecture-projects) | Sem. II | `MIPS` | Low-level memory addressing, stack optimization, recursion. |
 
 #### **Year 2**
