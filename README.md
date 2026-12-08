@@ -59,18 +59,7 @@
 | :--- | :---: | :---: | :--- |
 | 📊 [**Statistics Projects**](https://github.com/AriannaSiniscalchi/statistics-projects) | `Sem. I` | `R` | Probability distributions, data analysis, statistical inference. |
 
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=AriannaSiniscalchi&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F80ED&icon_color=2F80ED&text_color=7D8590" alt="Arianna's GitHub Stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AriannaSiniscalchi&layout=compact&hide_border=true&bg_color=00000000&title_color=2F80ED&text_color=7D8590" alt="Top Languages" />
-
 </div>
-
----
 
 ### 🎯 Professional Ethos
 
