@@ -9,6 +9,7 @@
 ![Italian](https://img.shields.io/badge/Italian-Native-009246?style=flat-square)
 ![English](https://img.shields.io/badge/English-B2-012169?style=flat-square)
 ![Spanish](https://img.shields.io/badge/Spanish-A1-AA151B?style=flat-square)
+![Korean](https://img.shields.io/badge/Korean-Learning_(Hangul)-CD2E3A?style=flat-square)
 
 </div>
 
@@ -16,7 +17,7 @@
 
 ### 💻 About Me
 
-> I'm a second-year undergraduate **Computer Engineering** student focusing on building a rock-solid foundation in procedural, object-oriented, and low-level software design. I love bridging the gap between rigorous backend infrastructure and intuitive, responsive user experiences (**UI/UX**). My ultimate passion lies in **frontend architectures** and **mobile development**.
+> I'm a second-year **Computer Engineering** student building a solid foundation in procedural, object-oriented, and low-level software engineering. While my academic work covers **Java**, **C++**, **MIPS Assembly**, and **R**, I am actively expanding toward **full-stack**, **cloud**, and **mobile development** — bridging reliable backend systems with clean, intuitive user experiences (**UI/UX**).
 
 ---
 
@@ -35,6 +36,15 @@
 
 ---
 
+### 🌱 Currently Exploring
+
+- **Backend & Web:** RESTful APIs, **TypeScript / React**, and Spring Boot fundamentals
+- **Cloud & DevOps:** **Docker**, containerized environments, and CI/CD with GitHub Actions
+- **Mobile & AI Integration:** Preparing for upcoming coursework in *Cloud Platforms & Mobile Applications* and *Introduction to Machine Learning*
+- **Languages:** Studying **Korean** (*Hangul* & foundational grammar, aiming for TOPIK I)
+
+---
+
 ### 🎓 Academic Path
 
 | Institution | Degree | Location | Timeline |
@@ -43,26 +53,12 @@
 
 ---
 
-### 📂 Featured Academic Projects
+### 📂 Featured Projects
 
-*A curated showcase of my core laboratory implementations throughout my degree.*
+*A curated showcase of my core laboratory implementations and technical coursework.*
 
 #### 🔹 Year 1
-| Project | Term | Stack | Key Learnings |
+| Project | Term | Stack | What It Does & Highlights |
 | :--- | :---: | :---: | :--- |
-| 💻 [**C++ Core Programming**](https://github.com/AriannaSiniscalchi/cpp-core-programming) | `Sem. I` | `C++` | Algorithmic logic, procedural design, input validation. |
-| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | `Sem. II` | `Java` | Object-oriented software design, inheritance, polymorphism. |
-| 💾 [**MIPS Architecture**](https://github.com/AriannaSiniscalchi/mips-architecture-projects) | `Sem. II` | `MIPS` | Low-level memory addressing, stack optimization, recursion. |
-
-#### 🔹 Year 2
-| Project / Course | Term | Stack | Key Learnings / Focus |
-| :--- | :---: | :---: | :--- |
-| 📊 [**Statistics Projects**](https://github.com/AriannaSiniscalchi/statistics-projects) | `Sem. I` | `R` | Probability distributions, data analysis, statistical inference. |
-
-</div>
-
-### 🎯 Professional Ethos
-
-* **Code Clarity:** Always striving for readable, scalable, and well-documented software.
-* **UI/UX Obsessed:** Designing with the user in mind, ensuring interfaces are not just functional, but engaging.
-* **Continuous Learning:** Treating academic studies as the starting line while actively exploring modern frameworks beyond the curriculum.
+| 💻 [**C++ Core Programming**](https://github.com/AriannaSiniscalchi/cpp-core-programming) | `Sem. I` | `C++` | Procedural programs focused on algorithmic problem-solving, structured logic, and robust input validation. |
+| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | `Sem. II` | `Java` | Object-oriented applications including a chess board simulator
