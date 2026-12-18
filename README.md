@@ -61,4 +61,18 @@
 | Project | Term | Stack | What It Does & Highlights |
 | :--- | :---: | :---: | :--- |
 | 💻 [**C++ Core Programming**](https://github.com/AriannaSiniscalchi/cpp-core-programming) | `Sem. I` | `C++` | Procedural programs focused on algorithmic problem-solving, structured logic, and robust input validation. |
-| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | `Sem. II` | `Java` | Object-oriented applications including a chess board simulator
+| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | `Sem. II` | `Java` | Object-oriented applications including a chess board simulator, built with custom exceptions, collections, and polymorphism. |
+| 💾 [**MIPS Architecture**](https://github.com/AriannaSiniscalchi/mips-architecture-projects) | `Sem. II` | `MIPS` | Low-level *Library & Loan Management System* built in MARS using macros, stack management, and memory addressing. |
+
+#### 🔹 Year 2
+| Project / Course | Term | Stack | What It Does & Highlights |
+| :--- | :---: | :---: | :--- |
+| 📊 [**Statistics Projects**](https://github.com/AriannaSiniscalchi/statistics-projects) | `Sem. I` | `R` | Discrete random variable modeling, probability distributions, and exploratory statistical analysis. |
+
+---
+
+### 🎯 Professional Ethos
+
+- **Code Clarity:** Always striving for readable, maintainable, and well-documented software.
+- **UI/UX Focus:** Designing with the user in mind, ensuring interfaces are both functional and engaging.
+- **Continuous Learning:** Treating university coursework as the starting line while actively exploring modern frameworks beyond the curriculum.
