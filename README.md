@@ -9,7 +9,6 @@
 ![Italian](https://img.shields.io/badge/Italian-Native-009246?style=flat-square)
 ![English](https://img.shields.io/badge/English-B2-012169?style=flat-square)
 ![Spanish](https://img.shields.io/badge/Spanish-A1-AA151B?style=flat-square)
-![Korean](https://img.shields.io/badge/Korean-Learning_(Hangul)-CD2E3A?style=flat-square)
 
 </div>
 
