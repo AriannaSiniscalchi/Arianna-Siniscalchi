@@ -6,9 +6,10 @@
 [![Email](https://img.shields.io/badge/Email-siniscalchi.arianna%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siniscalchi.arianna@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-AriannaSiniscalchi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AriannaSiniscalchi)
 
-![Italian](https://img.shields.io/badge/Italian-Native-009246?style=flat-square)
-![English](https://img.shields.io/badge/English-B2-012169?style=flat-square)
-![Spanish](https://img.shields.io/badge/Spanish-A1-AA151B?style=flat-square)
+<img src="https://img.shields.io/badge/Italian-Native-009246?style=flat-square" alt="Italian">
+<img src="https://img.shields.io/badge/English-B2-012169?style=flat-square" alt="English">
+<img src="https://img.shields.io/badge/Spanish-A1-AA151B?style=flat-square" alt="Spanish">
+<img src="https://img.shields.io/badge/Korean-Beginner-0047A0?style=flat-square" alt="Korean">
 
 </div>
 
@@ -26,10 +27,10 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Core Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **Low-Level** | ![MIPS Assembly](https://img.shields.io/badge/MIPS_Assembly-4A4A4A?style=for-the-badge&logo=cpu&logoColor=white) |
-| **Data & Statistics** | ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) |
-| **Workflow & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **Core Languages** | <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> |
+| **Low-Level** | <img src="https://img.shields.io/badge/MIPS_Assembly-4A4A4A?style=for-the-badge&logo=cpu&logoColor=white" alt="MIPS Assembly"> |
+| **Data & Statistics** | <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"> |
+| **Workflow & Tools** | <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> |
 
 </div>
 
@@ -48,7 +49,7 @@
 
 | Institution | Degree | Location | Timeline |
 | :--- | :--- | :--- | :--- |
-| **University of Bergamo** | B.Eng. in Computer Engineering | Dalmine (BG), Italy | `2025 – Present` *(Grad. 2028)* |
+| **University of Bergamo** | B.Eng. in Computer Engineering | Dalmine (BG), Italy | `2025 – Present` |
 
 ---
 
@@ -60,18 +61,4 @@
 | Project | Term | Stack | What It Does & Highlights |
 | :--- | :---: | :---: | :--- |
 | 💻 [**C++ Core Programming**](https://github.com/AriannaSiniscalchi/cpp-core-programming) | `Sem. I` | `C++` | Procedural programs focused on algorithmic problem-solving, structured logic, and robust input validation. |
-| 🚀 [**Java OOP Projects**](https://github.com/AriannaSiniscalchi/java-programming-foundations) | `Sem. II` | `Java` | Object-oriented applications including a chess board simulator, built with custom exceptions, collections, and polymorphism. |
-| 💾 [**MIPS Architecture**](https://github.com/AriannaSiniscalchi/mips-architecture-projects) | `Sem. II` | `MIPS` | Low-level *Library & Loan Management System* built in MARS using macros, stack management, and memory addressing. |
-
-#### 🔹 Year 2
-| Project / Course | Term | Stack | What It Does & Highlights |
-| :--- | :---: | :---: | :--- |
-| 📊 [**Statistics Projects**](https://github.com/AriannaSiniscalchi/statistics-projects) | `Sem. I` | `R` | Discrete random variable modeling, probability distributions, and exploratory statistical analysis. |
-
----
-
-### 🎯 Professional Ethos
-
-- **Code Clarity:** Always striving for readable, maintainable, and well-documented software.
-- **UI/UX Focus:** Designing with the user in mind, ensuring interfaces are both functional and engaging.
-- **Continuous Learning:** Treating university coursework as the starting line while actively exploring modern frameworks beyond the curriculum.
+| 🚀 [**Java OOP Projects
